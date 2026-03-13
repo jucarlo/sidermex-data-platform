@@ -205,3 +205,33 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Datos sensibles y grandes volúmenes
+data/raw/
+data/staging/
+data/processed/
+*.csv
+*.xlsx
+*.parquet
+
+# Entorno Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Credenciales
+*.env
+secrets.yml
+credentials.json
